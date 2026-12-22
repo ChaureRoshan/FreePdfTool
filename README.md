@@ -18,7 +18,7 @@
 Edit text and images directly, run OCR offline and use more than 45 PDF tools.
 No accounts, ads or telemetry.
 
-Source version: **v0.6.4-preview** (`versionCode 19`, applicationId `SVS.pdfinspector`).
+Source version: **v0.6.4** (`versionCode 20`, applicationId `SVS.pdfinspector`).
 
 ## Download
 
