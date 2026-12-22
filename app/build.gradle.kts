@@ -14,11 +14,11 @@ val keystoreProperties = Properties().apply {
 }
 
 android {
-    namespace = "SVS.pdfinspector"
+    namespace = "CHAURE.FreePdfTool"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "SVS.pdfinspector"
+        applicationId = "CHAURE.FreePdfTool"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

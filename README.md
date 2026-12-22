@@ -18,7 +18,7 @@
 Edit text and images directly, run OCR offline and use more than 45 PDF tools.
 No accounts, ads or telemetry.
 
-Source version: **v1.0** (`versionCode 1`, applicationId `SVS.pdfinspector`).
+Source version: **v1.0** (`versionCode 1`, applicationId `CHAURE.FreePdfTool`).
 
 ## Download
 
@@ -95,7 +95,7 @@ Tesseract native libraries for four Android ABIs.
 
 ## Project layout
 
-- `app/src/main/java/SVS/pdfinspector/` — activity, view model and UI
+- `app/src/main/java/CHAURE/FreePdfTool/` — activity, view model and UI
   - `engine/` — content-stream parser/editor, semantic analysis, table and shape-row editors, OCR, security checks
   - `tools/` — document converters, PDF operations, GST/POS, local servers and Android helpers
   - `ui/` — Compose screens, inspector, Direct Edit UI and tools hub
