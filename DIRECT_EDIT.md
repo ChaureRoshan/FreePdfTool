@@ -1,4 +1,4 @@
-# Direct PDF Editing (v0.6.4)
+# Direct PDF Editing (v1.0)
 
 FreePdfTool’s Direct Edit mode lets you change text, images and shapes in a PDF’s content stream. You can still inspect individual page elements in the inspector panel.
 
@@ -98,7 +98,7 @@ and OCR word edits, because each snapshot carries the page content stream and OC
   incremental-save reload and undo/redo via page snapshot), placement math, circle/ellipse
   recognition, shape-row detection/duplicate/delete, security inspection, OCR/text analysis.
 * `./gradlew :app:assembleDebug` builds `app/build/outputs/apk/debug/app-debug.apk`
-  (`versionCode 20`, `versionName 0.6.4`), containing `assets/tessdata/eng.traineddata`
+  (`versionCode 1`, `versionName 1.0`), containing `assets/tessdata/eng.traineddata`
   and the four Tesseract native ABIs.
 * On-device gesture/SAF picker/image decode/render/OCR execution was not run here (no
   emulator/device available in this environment); everything was verified by compilation,
