@@ -1,0 +1,4 @@
+FreePdfTool
+Copyright © 2026 Roshan Chaure. All rights reserved.
+
+Third-party libraries, fonts and other assets remain subject to their respective licences. Rights previously granted for earlier versions remain in effect.

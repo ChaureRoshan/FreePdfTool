@@ -1,0 +1,10 @@
+FreePdfTool brings more than 45 PDF tools to Android. Edit existing text, move images and inspect individual objects on a page. Save your changes to a separate copy.
+
+• Merge, split, rotate and compress PDF files.
+• Scan documents and recognize text offline.
+• Inspect drawing commands and adjust individual elements.
+• Share documents over a local network when you choose.
+
+Text edits preserve the page layout. Long replacements may need manual positioning because surrounding lines do not automatically reflow.
+
+No account required. No ads or telemetry.
